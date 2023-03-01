@@ -50,7 +50,7 @@ Check health of node and wallet on mainnet:
 Monitor mainnet wallet and node logs (Ctrl + c to stop):
 
     $ cardano-up mainnet node tail
-    $ cardano-up mainnet wallet tail
+    $ cardano-up mainnet wallet tail -n 100
 
 Stop preprod node:
 
